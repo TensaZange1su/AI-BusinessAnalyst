@@ -10,7 +10,7 @@ from requests.auth import HTTPBasicAuth
 
 
 #Настройка OpenAI клиента
-openai.api_key = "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" # your gpt api key
+openai.api_key = "your gpt api key" # your gpt api key
 
 #  Конфигурация диалога
 
